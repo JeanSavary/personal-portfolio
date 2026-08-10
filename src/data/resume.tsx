@@ -59,6 +59,37 @@ export const DATA = {
 
   work: [
     {
+      company: "Collective.work",
+      href: "https://www.collective.work/",
+      badges: ["Employee"],
+      location: "Remote",
+      title: "Lead AI Engineer",
+      logoUrl: "/collective-logo.jpeg",
+      start: "March 2026",
+      end: "Present",
+      description:
+        "Own the end-to-end development of an AI recruiting agent that turns natural-language hiring needs into structured search plans, scored evaluation criteria, and iterative candidate retrieval. Building a conversational version that lets recruiters refine results through feedback on previously returned profiles. Reduced LLM costs by approximately 50%, made search 1.5x faster, launched two major agent versions, and increased customer satisfaction by 20%.",
+      context:
+        "All-in-one, AI-native recruiting platform connecting recruiters and clients with the most relevant talent",
+      responsibilities: [
+        "Own the end-to-end design, development, and maintenance of the recruiter AI agent",
+        "Transform natural-language hiring needs and job descriptions into agent plans with hard filters and scored candidate evaluation criteria",
+        "Design iterative Elasticsearch retrieval that builds and refines database queries based on the quality of returned candidates",
+        "Generate curated candidate shortlists with AI analysis explaining each profile's fit against the recruiter's needs",
+        "Build a new conversational agent that lets recruiters refine searches through a feedback loop based on previously returned candidates",
+        "Turn user feedback and feature requests into product improvements while optimizing every stage of the multi-step agent",
+      ],
+      results: [
+        "Reduced LLM costs by approximately 50% through open-source models and provider routing",
+        "Built an evaluation platform to measure quality and prevent regressions across agent changes",
+        "Made candidate search 1.5x faster through end-to-end agent optimization",
+        "Launched two major new versions of the recruiting agent",
+        "Increased customer satisfaction by 20%",
+      ],
+      stack:
+        "TypeScript, NestJS, Elasticsearch, PostgreSQL, AWS, Kubernetes, OpenRouter, LLMs, Langfuse, LangChain, Docker, React, GraphQL, GitHub, Datadog",
+    },
+    {
       company: "HoptyCV",
       href: "https://hoptycv.com",
       badges: [],

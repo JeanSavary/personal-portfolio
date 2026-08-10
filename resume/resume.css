@@ -1,0 +1,279 @@
+@page {
+  size: A4;
+  margin: 10mm 0 0;
+}
+
+@page :first {
+  margin-top: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.4;
+  color: #333;
+  background: #fff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.container {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 15mm 20mm;
+}
+
+.header {
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 28pt;
+  font-weight: 300;
+  color: #2c3e50;
+  letter-spacing: -0.5px;
+  margin-bottom: 4px;
+}
+
+.header .subtitle {
+  font-size: 13pt;
+  color: #555;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 9pt;
+  color: #666;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+}
+
+.summary {
+  background: #f8f9fa;
+  padding: 12px 15px;
+  border-left: 3px solid #2c3e50;
+  margin-bottom: 20px;
+  font-size: 10pt;
+  line-height: 1.5;
+}
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: 14pt;
+  font-weight: 600;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #ddd;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 15px;
+  margin-bottom: 5px;
+}
+
+.skill-category {
+  font-size: 9pt;
+}
+
+.skill-category strong {
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.skill-category span {
+  color: #555;
+  line-height: 1.4;
+}
+
+.experience-item {
+  margin-bottom: 20px;
+  page-break-inside: avoid;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+  margin-bottom: 3px;
+}
+
+.experience-title {
+  font-size: 11pt;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.experience-title.role-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.company-logo {
+  width: 24px;
+  height: 24px;
+  padding: 2px;
+  border: 1px solid #d9dde1;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.experience-period {
+  flex: none;
+  font-size: 9pt;
+  color: #777;
+  font-style: italic;
+}
+
+.experience-company {
+  font-size: 10pt;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.experience-item ul {
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+.experience-item li {
+  font-size: 9.5pt;
+  line-height: 1.45;
+  margin-bottom: 3px;
+  color: #444;
+}
+
+.experience-item li.outcome {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.stack {
+  font-size: 8.5pt;
+  color: #666;
+  margin-top: 5px;
+  font-style: italic;
+  padding-top: 3px;
+  border-top: 1px dotted #ddd;
+}
+
+.other-experience-section {
+  margin-top: 8px;
+  font-size: 9pt;
+}
+
+.other-experience-title {
+  font-size: 9.5pt;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+.other-exp-item {
+  margin-bottom: 2px;
+  font-size: 9pt;
+  color: #444;
+  display: flex;
+  align-items: baseline;
+}
+
+.other-exp-left {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: baseline;
+}
+
+.other-exp-role {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.other-exp-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.other-exp-company {
+  color: #555;
+}
+
+.other-exp-period {
+  color: #777;
+  font-style: italic;
+  margin-left: auto;
+  padding-left: 15px;
+}
+
+.education-item {
+  margin-bottom: 8px;
+}
+
+.education-item strong {
+  font-size: 10pt;
+  color: #2c3e50;
+}
+
+.education-item span {
+  font-size: 9pt;
+  color: #666;
+}
+
+.languages {
+  display: flex;
+  gap: 20px;
+  font-size: 9pt;
+}
+
+.final-sections {
+  page-break-inside: avoid;
+}
+
+@media print {
+  .container {
+    padding: 10mm 15mm;
+  }
+
+  .summary {
+    margin-bottom: 17px;
+  }
+
+  .section {
+    margin-bottom: 16px;
+  }
+
+  .experience-item {
+    margin-bottom: 16px;
+  }
+
+  .experience-item li {
+    font-size: 9.25pt;
+    line-height: 1.4;
+    margin-bottom: 2px;
+  }
+}

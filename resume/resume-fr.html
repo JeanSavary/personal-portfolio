@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jean Savary - Lead AI Engineer &amp; Full-Stack AI Builder | TypeScript, Python, React, Node.js</title>
+    <style>@page {
+  size: A4;
+  margin: 10mm 0 0;
+}
+
+@page :first {
+  margin-top: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.4;
+  color: #333;
+  background: #fff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.container {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 15mm 20mm;
+}
+
+.header {
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 28pt;
+  font-weight: 300;
+  color: #2c3e50;
+  letter-spacing: -0.5px;
+  margin-bottom: 4px;
+}
+
+.header .subtitle {
+  font-size: 13pt;
+  color: #555;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 9pt;
+  color: #666;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+}
+
+.summary {
+  background: #f8f9fa;
+  padding: 12px 15px;
+  border-left: 3px solid #2c3e50;
+  margin-bottom: 20px;
+  font-size: 10pt;
+  line-height: 1.5;
+}
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: 14pt;
+  font-weight: 600;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #ddd;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 15px;
+  margin-bottom: 5px;
+}
+
+.skill-category {
+  font-size: 9pt;
+}
+
+.skill-category strong {
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.skill-category span {
+  color: #555;
+  line-height: 1.4;
+}
+
+.experience-item {
+  margin-bottom: 20px;
+  page-break-inside: avoid;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+  margin-bottom: 3px;
+}
+
+.experience-title {
+  font-size: 11pt;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.experience-title.role-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.company-logo {
+  width: 24px;
+  height: 24px;
+  padding: 2px;
+  border: 1px solid #d9dde1;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.experience-period {
+  flex: none;
+  font-size: 9pt;
+  color: #777;
+  font-style: italic;
+}
+
+.experience-company {
+  font-size: 10pt;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.experience-item ul {
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+.experience-item li {
+  font-size: 9.5pt;
+  line-height: 1.45;
+  margin-bottom: 3px;
+  color: #444;
+}
+
+.experience-item li.outcome {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.stack {
+  font-size: 8.5pt;
+  color: #666;
+  margin-top: 5px;
+  font-style: italic;
+  padding-top: 3px;
+  border-top: 1px dotted #ddd;
+}
+
+.other-experience-section {
+  margin-top: 8px;
+  font-size: 9pt;
+}
+
+.other-experience-title {
+  font-size: 9.5pt;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+.other-exp-item {
+  margin-bottom: 2px;
+  font-size: 9pt;
+  color: #444;
+  display: flex;
+  align-items: baseline;
+}
+
+.other-exp-left {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: baseline;
+}
+
+.other-exp-role {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.other-exp-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.other-exp-company {
+  color: #555;
+}
+
+.other-exp-period {
+  color: #777;
+  font-style: italic;
+  margin-left: auto;
+  padding-left: 15px;
+}
+
+.education-item {
+  margin-bottom: 8px;
+}
+
+.education-item strong {
+  font-size: 10pt;
+  color: #2c3e50;
+}
+
+.education-item span {
+  font-size: 9pt;
+  color: #666;
+}
+
+.languages {
+  display: flex;
+  gap: 20px;
+  font-size: 9pt;
+}
+
+.final-sections {
+  page-break-inside: avoid;
+}
+
+@media print {
+  .container {
+    padding: 10mm 15mm;
+  }
+
+  .summary {
+    margin-bottom: 17px;
+  }
+
+  .section {
+    margin-bottom: 16px;
+  }
+
+  .experience-item {
+    margin-bottom: 16px;
+  }
+
+  .experience-item li {
+    font-size: 9.25pt;
+    line-height: 1.4;
+    margin-bottom: 2px;
+  }
+}
+</style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Jean Savary</h1>
+        <div class="subtitle">Lead AI Engineer &amp; Full-Stack AI Builder | TypeScript, Python, React, Node.js</div>
+        <div class="contact-info">
+          <span>📧 jeansvy@gmail.com</span>
+          <span>🔗 linkedin.com/in/jean-savary-806681131</span>
+          <span>📍 Madrid, Espagne</span>
+          <span>🇫🇷🇺🇸🇪🇸 Trilingue</span>
+        </div>
+      </div>
+
+      <div class="summary">Lead AI Engineer et double fondateur avec plus de 6 ans d&#039;expérience dans la conception et la mise en production de produits alimentés par l&#039;IA. Expertise approfondie en TypeScript, React, Node.js et Python, ainsi qu&#039;en agents LLM, frameworks d&#039;évaluation, recherche de candidats, NLP et embeddings. Habitué à travailler directement avec les clients, à itérer rapidement sur leurs retours et à piloter la livraison de bout en bout dans des environnements très autonomes.</div>
+
+      <div class="section">
+        <div class="section-title">Compétences Techniques</div>
+        <div class="skills-grid">
+          <div class="skill-category"><strong>Développement Full-Stack</strong><span>React, TypeScript, Next.js, Node.js, NestJS, Python, FastAPI, REST APIs, GraphQL, Webhooks</span></div>
+          <div class="skill-category"><strong>IA/ML &amp; LLMs</strong><span>LangChain, Langfuse, OpenRouter, LLM prompting and evaluation, embeddings, RAG, agent orchestration</span></div>
+          <div class="skill-category"><strong>Cloud, DevOps &amp; Intégrations</strong><span>AWS (EC2, S3, Lambda, RDS, EKS), Docker, Kubernetes, CI/CD, Vercel, Supabase, third-party API integration</span></div>
+          <div class="skill-category"><strong>Bases de données &amp; Data Engineering</strong><span>Elasticsearch, PostgreSQL, Redis, MongoDB, ChromaDB, Airflow, Celery, ETL pipelines, real-time processing</span></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Expérience Professionnelle</div>
+
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Lead AI Engineer</span>
+      </div>
+      <div class="experience-period">Mars 2026 – Présent</div>
+    </div>
+    <div class="experience-company">Collective.work • Plateforme de recrutement AI-native • Remote (Employé)</div>
+    <ul>
+      <li>Responsable de bout en bout de la conception, du développement et de la maintenance de l&#039;agent IA recruteur</li><li>Transforme les besoins de recrutement en plans d&#039;action, filtres stricts et critères d&#039;évaluation scorés</li><li>Construit une recherche Elasticsearch itérative affinant les requêtes selon la qualité des candidats</li><li>Fournit des sélections de profils avec une analyse IA expliquant l&#039;adéquation de chaque candidat</li><li>Développe un agent conversationnel avec boucle de feedback sur les candidats déjà proposés</li><li>Transforme les retours utilisateurs en fonctionnalités et optimise chaque étape de l&#039;agent</li>
+      <li class="outcome">Réduction des coûts LLM d&#039;environ 50% et recherche de candidats 1,5× plus rapide</li><li class="outcome">Création d&#039;une plateforme d&#039;évaluation, lancement de 2 versions majeures et hausse de 20% de la satisfaction client</li>
+    </ul>
+    <div class="stack"><strong>Stack:</strong> TypeScript, NestJS, Elasticsearch, PostgreSQL, AWS, Kubernetes, OpenRouter, LLMs, Langfuse, LangChain, Docker, React, GraphQL, GitHub, Datadog</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Co-fondateur &amp; Lead Data Engineer</span>
+      </div>
+      <div class="experience-period">Avril 2025 – Présent</div>
+    </div>
+    <div class="experience-company">HoptyCV • Plateforme SaaS • Remote</div>
+    <ul>
+      <li>Développement d&#039;une solution IA de génération automatique de dossiers de compétences</li><li>Architecture FastAPI avec agents pour parsing de CV, extraction et scoring de compétences</li><li>Construction d&#039;un pipeline ETL à grande échelle et d&#039;un système de templates PDF dynamiques</li><li>Intégration de LLMs pour analyse sémantique, matching et adaptation aux offres d&#039;emploi</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> Python, FastAPI, PostgreSQL, Redis, Celery, Airflow, AWS, Docker, APIs LLM, Supabase</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Co-fondateur &amp; Backend Engineer</span>
+      </div>
+      <div class="experience-period">Septembre 2024 – Mars 2025</div>
+    </div>
+    <div class="experience-company">Reevu • CRM pour créateurs YouTube • Remote</div>
+    <ul>
+      <li>Conception et développement du backend d&#039;une plateforme d&#039;analytics vidéo YouTube</li><li>Construction d&#039;une ingestion ETL temps réel des commentaires et métriques YouTube</li><li>Développement de modèles ML pour analyse de sentiment et extraction d&#039;insights</li><li>Optimisation de PostgreSQL pour des requêtes sur des millions de commentaires</li><li>Création d&#039;un pipeline NLP de segmentation d&#039;audience par vectorisation et clustering</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> Python, FastAPI, PostgreSQL, Redis, OpenAI API, Embeddings, NLP, AWS, Docker, Celery</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Chief Technology Officer (CTO)</span>
+      </div>
+      <div class="experience-period">Avril 2024 – Décembre 2024</div>
+    </div>
+    <div class="experience-company">Seeqle • Sourcing de candidats par IA • Paris (Remote)</div>
+    <ul>
+      <li>Pilotage d&#039;une refonte complète du backend et de l&#039;architecture microservices</li><li>Conception d&#039;une base de données de personas optimisée pour la recherche de candidats</li><li>Pipeline Airflow pour parsing de CV, extraction d&#039;entités et scoring de compétences par LLM</li><li>Encadrement des équipes Backend et Data (2–3 personnes chacune), architecture et code reviews</li><li>Réduction du traitement des CV de 30s à 2s et de la latence API de 5s à 500ms</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> Python, FastAPI, PostgreSQL, Redis, Airflow, OpenAI, Railway, AWS, Docker, Kubernetes</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Data Scientist &amp; Backend Engineer</span>
+      </div>
+      <div class="experience-period">Mars 2024 – Juin 2024</div>
+    </div>
+    <div class="experience-company">Animaj • Audiovisuel • Paris (Freelance)</div>
+    <ul>
+      <li>Pipeline vidéo de détection d&#039;épisodes sur environ 50K compilations</li><li>Développement d&#039;embeddings visuels personnalisés et d&#039;un système de classification intelligent</li><li>Stockage distribué et recherche de similarité avec AWS S3 et ChromaDB</li><li>Déploiement et orchestration du traitement distribué sur AWS EC2</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> Python, OpenCV, Embeddings, ChromaDB, AWS, Pytube, NumPy, Pandas, Scikit-learn</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Team Leader | Data Science &amp; Backend Python</span>
+      </div>
+      <div class="experience-period">Décembre 2022 – Septembre 2024</div>
+    </div>
+    <div class="experience-company">Diagoriente • Paris</div>
+    <ul>
+      <li>Management d&#039;une équipe de 4 data scientists/engineers sur des projets backend Python et ML</li><li>Développement de microservices avec FastAPI et Django</li><li>Création d&#039;une base de données graphe ArangoDB pour les compétences professionnelles</li><li>Conception d&#039;APIs REST pour un moteur de recommandation basé sur le ML</li>
+
+    </ul>
+
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Data Scientist</span>
+      </div>
+      <div class="experience-period">Septembre 2018 – Mars 2020</div>
+    </div>
+    <div class="experience-company">Evaneos • Région de Paris</div>
+    <ul>
+      <li>Création d&#039;un outil de taggage NLP automatique pour les données de projets de voyage</li><li>Analyses pour les équipes vente, marketing, acquisition et produit</li><li>Développement d&#039;une plateforme de reporting, d&#039;un scoring de sessions et de modèles de pricing</li><li>Analyses de clustering clients/destinations et études de causalité</li><li>Formation de l&#039;équipe Data à SQL, BigQuery et Python</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> Python, Flask, BigQuery, Jupyter, Scikit-learn, NLP, Dask, Google Analytics</div>
+  </div>
+
+  <div class="other-experience-section">
+    <div class="other-experience-title">Autres Expériences:</div>
+
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Backend Engineer Python</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">MARBL</span>
+            </div>
+            <span class="other-exp-period">Juillet 2021 – Octobre 2022</span>
+          </div>
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Lead Teacher Data Science</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">Le Wagon</span>
+            </div>
+            <span class="other-exp-period">Juin 2021 – Décembre 2021</span>
+          </div>
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Data Engineer</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">Stealth</span>
+            </div>
+            <span class="other-exp-period">Janvier 2021 – Mars 2022</span>
+          </div>
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Data Scientist &amp; Backend Engineer</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">Innov-Training</span>
+            </div>
+            <span class="other-exp-period">Juillet 2020 – Décembre 2020</span>
+          </div>
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">CTO</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">Bouge</span>
+            </div>
+            <span class="other-exp-period">Juin 2020 – Mars 2021</span>
+          </div>
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Data Analyst Operations</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">MoovOne</span>
+            </div>
+            <span class="other-exp-period">Septembre 2021 – Novembre 2021</span>
+          </div>
+  </div>
+      </div>
+
+      <div class="final-sections">
+        <div class="section education-section">
+          <div class="section-title">Formation</div>
+
+                <div class="education-item">
+                  <strong>Diplôme d&#039;Ingénieur – Computer Science</strong><br />
+                  <span>IMT Atlantique • 2017 – 2020</span>
+                </div>
+                <div class="education-item">
+                  <strong>Master of Science – Computer Science</strong><br />
+                  <span>École Polytechnique de Montréal • 2018</span>
+                </div>
+        </div>
+
+        <div class="section languages-section">
+          <div class="section-title">Langues</div>
+          <div class="languages">
+            <span>🇫🇷 Français (Natif, C2)</span><span>🇺🇸 Anglais (Professionnel, C1)</span><span>🇪🇸 Espagnol (Professionnel, B2)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

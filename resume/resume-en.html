@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jean Savary - Full-Stack Engineer &amp; AI Builder | Python, React, TypeScript, Node.js</title>
+    <style>@page {
+  size: A4;
+  margin: 10mm 0 0;
+}
+
+@page :first {
+  margin-top: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.4;
+  color: #333;
+  background: #fff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.container {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 15mm 20mm;
+}
+
+.header {
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 28pt;
+  font-weight: 300;
+  color: #2c3e50;
+  letter-spacing: -0.5px;
+  margin-bottom: 4px;
+}
+
+.header .subtitle {
+  font-size: 13pt;
+  color: #555;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 9pt;
+  color: #666;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+}
+
+.summary {
+  background: #f8f9fa;
+  padding: 12px 15px;
+  border-left: 3px solid #2c3e50;
+  margin-bottom: 20px;
+  font-size: 10pt;
+  line-height: 1.5;
+}
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: 14pt;
+  font-weight: 600;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #ddd;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 15px;
+  margin-bottom: 5px;
+}
+
+.skill-category {
+  font-size: 9pt;
+}
+
+.skill-category strong {
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.skill-category span {
+  color: #555;
+  line-height: 1.4;
+}
+
+.experience-item {
+  margin-bottom: 20px;
+  page-break-inside: avoid;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+  margin-bottom: 3px;
+}
+
+.experience-title {
+  font-size: 11pt;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.experience-title.role-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.company-logo {
+  width: 24px;
+  height: 24px;
+  padding: 2px;
+  border: 1px solid #d9dde1;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.experience-period {
+  flex: none;
+  font-size: 9pt;
+  color: #777;
+  font-style: italic;
+}
+
+.experience-company {
+  font-size: 10pt;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.experience-item ul {
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+.experience-item li {
+  font-size: 9.5pt;
+  line-height: 1.45;
+  margin-bottom: 3px;
+  color: #444;
+}
+
+.experience-item li.outcome {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.stack {
+  font-size: 8.5pt;
+  color: #666;
+  margin-top: 5px;
+  font-style: italic;
+  padding-top: 3px;
+  border-top: 1px dotted #ddd;
+}
+
+.other-experience-section {
+  margin-top: 8px;
+  font-size: 9pt;
+}
+
+.other-experience-title {
+  font-size: 9.5pt;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+.other-exp-item {
+  margin-bottom: 2px;
+  font-size: 9pt;
+  color: #444;
+  display: flex;
+  align-items: baseline;
+}
+
+.other-exp-left {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: baseline;
+}
+
+.other-exp-role {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.other-exp-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.other-exp-company {
+  color: #555;
+}
+
+.other-exp-period {
+  color: #777;
+  font-style: italic;
+  margin-left: auto;
+  padding-left: 15px;
+}
+
+.education-item {
+  margin-bottom: 8px;
+}
+
+.education-item strong {
+  font-size: 10pt;
+  color: #2c3e50;
+}
+
+.education-item span {
+  font-size: 9pt;
+  color: #666;
+}
+
+.languages {
+  display: flex;
+  gap: 20px;
+  font-size: 9pt;
+}
+
+.final-sections {
+  page-break-inside: avoid;
+}
+
+@media print {
+  .container {
+    padding: 10mm 15mm;
+  }
+
+  .summary {
+    margin-bottom: 17px;
+  }
+
+  .section {
+    margin-bottom: 16px;
+  }
+
+  .experience-item {
+    margin-bottom: 16px;
+  }
+
+  .experience-item li {
+    font-size: 9.25pt;
+    line-height: 1.4;
+    margin-bottom: 2px;
+  }
+}
+</style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Jean Savary</h1>
+        <div class="subtitle">Full-Stack Engineer &amp; AI Builder | Python, React, TypeScript, Node.js</div>
+        <div class="contact-info">
+          <span>📧 jeansvy@gmail.com</span>
+          <span>🔗 linkedin.com/in/jean-savary-806681131</span>
+          <span>📍 Madrid, Spain</span>
+          <span>🇫🇷🇺🇸🇪🇸 Trilingual</span>
+        </div>
+      </div>
+
+      <div class="summary">Full-Stack Engineer with 6+ years building and shipping AI-powered products from zero to production. Two-time founder with deep experience across the entire stack — React, TypeScript, Node.js, and Python — combined with hands-on AI/ML expertise including LLM integration, prompt engineering, NLP, and embeddings. Proven track record of working directly with customers, rapidly iterating on solutions, and owning end-to-end delivery in fast-paced, high-autonomy environments. Thrive at the intersection of technical development and customer impact.</div>
+
+      <div class="section">
+        <div class="section-title">Technical Skills</div>
+        <div class="skills-grid">
+          <div class="skill-category"><strong>Full-Stack Development</strong><span>React, TypeScript, Next.js, Node.js, NestJS, Python, FastAPI, REST APIs, GraphQL, Webhooks</span></div>
+          <div class="skill-category"><strong>AI/ML &amp; LLMs</strong><span>LangChain, Langfuse, OpenRouter, LLM prompting and evaluation, embeddings, RAG, agent orchestration</span></div>
+          <div class="skill-category"><strong>Cloud, DevOps &amp; Integrations</strong><span>AWS (EC2, S3, Lambda, RDS, EKS), Docker, Kubernetes, CI/CD, Vercel, Supabase, third-party API integration</span></div>
+          <div class="skill-category"><strong>Databases &amp; Data Engineering</strong><span>Elasticsearch, PostgreSQL, Redis, MongoDB, ChromaDB, Airflow, Celery, ETL pipelines, real-time processing</span></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Professional Experience</div>
+
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Lead AI Engineer</span>
+      </div>
+      <div class="experience-period">March 2026 – Present</div>
+    </div>
+    <div class="experience-company">Collective.work • AI-native Recruiting Platform • Remote (Employee)</div>
+    <ul>
+      <li>Own the end-to-end design, development, and maintenance of the recruiter AI agent</li><li>Transform hiring needs into agent plans with hard filters and scored candidate evaluation criteria</li><li>Build iterative Elasticsearch retrieval that refines queries based on candidate quality</li><li>Deliver curated shortlists with AI analysis explaining each candidate&#039;s fit</li><li>Build a conversational agent with a feedback loop over previously returned candidates</li><li>Turn user feedback into product features and optimize every stage of the multi-step agent</li>
+      <li class="outcome">Reduced LLM costs by ~50% and made candidate search 1.5× faster</li><li class="outcome">Built an evaluation platform, launched 2 major agent versions, and increased customer satisfaction by 20%</li>
+    </ul>
+    <div class="stack"><strong>Stack:</strong> TypeScript, NestJS, Elasticsearch, PostgreSQL, AWS, Kubernetes, OpenRouter, LLMs, Langfuse, LangChain, Docker, React, GraphQL, GitHub, Datadog</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Co-founder &amp; Full-Stack Engineer</span>
+      </div>
+      <div class="experience-period">April 2025 – Present</div>
+    </div>
+    <div class="experience-company">HoptyCV • AI-Powered SaaS Platform</div>
+    <ul>
+      <li>Built end-to-end SaaS platform from scratch: React/Next.js frontend and FastAPI backend for AI-driven skills portfolio generation</li><li>Designed and deployed LLM-powered AI agents using LangChain for CV parsing, semantic skills extraction, and intelligent job matching</li><li>Implemented advanced prompt engineering pipelines with OpenAI, Perplexity, and Anthropic APIs, iterating on accuracy and latency</li><li>Built a voice-to-text resume editing feature using real-time transcription and LLM processing</li><li>Built robust API integrations and asynchronous agent orchestration with Celery and Airflow for batch processing at scale</li><li>Shipped features iteratively from direct customer feedback, from onboarding flows to PDF generation</li><li>Owned the full product lifecycle: architecture, development, deployment, and customer delivery</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> React, Next.js, TypeScript, Python, FastAPI, LangChain, PostgreSQL, Redis, Celery, Airflow, AWS, Docker, OpenAI/Claude APIs, Voice AI, Supabase</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Co-founder &amp; Full-Stack Engineer</span>
+      </div>
+      <div class="experience-period">September 2024 – March 2025</div>
+    </div>
+    <div class="experience-company">Reevu • AI-Powered YouTube Analytics CRM</div>
+    <ul>
+      <li>Shipped a full-stack analytics platform from concept to production: React dashboards and Python backend</li><li>Integrated the YouTube API for real-time ingestion of video metrics and comments across thousands of channels</li><li>Built ML models for sentiment analysis and an NLP pipeline with vectorization for audience segmentation using LlamaIndex</li><li>Designed and managed REST APIs, webhooks, and third-party integrations for seamless data flow</li><li>Worked directly with early users to iterate on features and prioritize high-impact solutions under tight deadlines</li><li>Managed backend infrastructure, AI features, frontend dashboards, and customer onboarding in parallel</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> React, TypeScript, Next.js, Python, FastAPI, LlamaIndex, PostgreSQL, Redis, OpenAI API, NLP (spaCy), AWS, Docker, Celery</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Chief Technology Officer (CTO)</span>
+      </div>
+      <div class="experience-period">April 2024 – December 2024</div>
+    </div>
+    <div class="experience-company">Seeqle • AI Candidate Sourcing • Paris (Remote)</div>
+    <ul>
+      <li>Led a full technical overhaul: migrated the frontend from Angular to React/Next.js and rebuilt the backend microservices architecture</li><li>Built an LLM-powered Airflow, LangChain, and OpenAI pipeline for automated CV parsing, entity extraction, and skills scoring</li><li>Delivered major performance gains: CV processing from 30s to 2s and API latency from 5s to 500ms</li><li>Managed cross-functional teams of 5–6 engineers across architecture, code reviews, sprint planning, and customer delivery</li><li>Owned API design and third-party integrations with external HR platforms and data providers</li><li>Drove product strategy and the technical roadmap alongside the CEO and product stakeholders</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> React, Next.js, TypeScript, Python, FastAPI, LangChain, PostgreSQL, Redis, Airflow, OpenAI API, Railway, AWS, Docker, Kubernetes</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>AI/ML Engineer (Freelance)</span>
+      </div>
+      <div class="experience-period">March 2024 – June 2024</div>
+    </div>
+    <div class="experience-company">Animaj • Media &amp; Entertainment</div>
+    <ul>
+      <li>Deployed an AI-powered video analysis system processing 50K+ videos with custom embeddings and vector search</li><li>Built the end-to-end ML pipeline: video ingestion, frame extraction, vector encoding, and similarity search</li><li>Worked directly with the client to scope requirements, iterate on prototypes, and deliver a production-ready solution</li><li>Designed distributed processing on AWS for scalable, cost-efficient batch operations</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> Python, OpenCV, Embeddings, Pinecone, ChromaDB, AWS (S3, EC2), NumPy, Pandas, Scikit-learn</div>
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Team Leader | Full-Stack &amp; Data Engineering</span>
+      </div>
+      <div class="experience-period">December 2022 – September 2024</div>
+    </div>
+    <div class="experience-company">Diagoriente</div>
+    <ul>
+      <li>Led a team of 4 engineers building a full-stack platform for professional skills matching and recommendation</li><li>Developed microservices with FastAPI and Django, an ArangoDB graph database, and ML-based APIs</li><li>Collaborated with product, design, and stakeholders to define and ship features iteratively</li><li>Mentored junior engineers on best practices, code quality, and agile delivery</li>
+
+    </ul>
+
+  </div>
+  <div class="experience-item">
+    <div class="experience-header">
+      <div class="experience-title ">
+
+        <span>Data Scientist &amp; Full-Stack Developer</span>
+      </div>
+      <div class="experience-period">September 2018 – March 2020</div>
+    </div>
+    <div class="experience-company">Evaneos • Travel Tech</div>
+    <ul>
+      <li>Built an NLP-powered tagging system for automated text classification of travel project data</li><li>Developed an internal reporting platform with Flask and React and delivered analyses for sales, marketing, and product teams</li><li>Created ML models for session scoring, pricing optimization, and customer clustering</li><li>Trained non-technical stakeholders on SQL, BigQuery, and Python, bridging technical and business domains</li>
+
+    </ul>
+    <div class="stack"><strong>Stack:</strong> Python, Flask, React, BigQuery, Scikit-learn, NLP, Dask, Google Analytics</div>
+  </div>
+
+  <div class="other-experience-section">
+    <div class="other-experience-title">Other Experience:</div>
+
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Full-Stack Engineer</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">MARBL</span>
+            </div>
+            <span class="other-exp-period">July 2021 – October 2022</span>
+          </div>
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Lead Teacher Data Science &amp; Python</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">Le Wagon</span>
+            </div>
+            <span class="other-exp-period">June 2021 – December 2021</span>
+          </div>
+          <div class="other-exp-item">
+            <div class="other-exp-left">
+              <span class="other-exp-role">Data Engineer</span>
+              <span class="other-exp-separator">|</span>
+              <span class="other-exp-company">Stealth Startup</span>
+            </div>
+            <span class="other-exp-period">January 2021 – March 2022</span>
+          </div>
+  </div>
+      </div>
+
+      <div class="final-sections">
+        <div class="section education-section">
+          <div class="section-title">Education</div>
+
+                <div class="education-item">
+                  <strong>Engineering Degree – Computer Science &amp; Digital Technologies</strong><br />
+                  <span>IMT Atlantique • 2017 – 2020</span>
+                </div>
+                <div class="education-item">
+                  <strong>Master of Science – Computer Science</strong><br />
+                  <span>École Polytechnique de Montréal • 2018</span>
+                </div>
+        </div>
+
+        <div class="section languages-section">
+          <div class="section-title">Languages</div>
+          <div class="languages">
+            <span>🇫🇷 French (Native, C2)</span><span>🇺🇸 English (Professional, C1)</span><span>🇪🇸 Spanish (Professional, B2)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

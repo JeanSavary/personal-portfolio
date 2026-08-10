@@ -57,6 +57,27 @@ export const translations = {
     location: "Madrid, Spain",
     work: [
       {
+        title: "Lead AI Engineer",
+        start: "March 2026",
+        context:
+          "All-in-one, AI-native recruiting platform connecting recruiters and clients with the most relevant talent.",
+        responsibilities: [
+          "Own the end-to-end design, development, and maintenance of the recruiter AI agent",
+          "Transform natural-language hiring needs and job descriptions into agent plans with hard filters and scored candidate evaluation criteria",
+          "Design iterative Elasticsearch retrieval that builds and refines database queries based on the quality of returned candidates",
+          "Generate curated candidate shortlists with AI analysis explaining each profile's fit against the recruiter's needs",
+          "Build a new conversational agent that lets recruiters refine searches through a feedback loop based on previously returned candidates",
+          "Turn user feedback and feature requests into product improvements while optimizing every stage of the multi-step agent",
+        ],
+        results: [
+          "Reduced LLM costs by approximately 50% through open-source models and provider routing",
+          "Built an evaluation platform to measure quality and prevent regressions across agent changes",
+          "Made candidate search 1.5x faster through end-to-end agent optimization",
+          "Launched two major new versions of the recruiting agent",
+          "Increased customer satisfaction by 20%",
+        ],
+      },
+      {
         title: "Co-founder & CTO",
         start: "April 2025",
         context:
@@ -255,6 +276,27 @@ export const translations = {
     location: "Madrid, Espagne",
     work: [
       {
+        title: "Lead AI Engineer",
+        start: "Mars 2026",
+        context:
+          "Plateforme de recrutement tout-en-un et AI-native qui met en relation recruteurs et clients avec les talents les plus pertinents.",
+        responsibilities: [
+          "Responsabilité de bout en bout de la conception, du développement et de la maintenance de l'agent IA destiné aux recruteurs",
+          "Transformation des besoins de recrutement et fiches de poste en langage naturel en plans d'action, filtres stricts et critères d'évaluation scorés",
+          "Conception d'une recherche Elasticsearch itérative qui génère et affine les requêtes selon la qualité des candidats retournés",
+          "Génération de sélections de candidats avec une analyse IA expliquant l'adéquation de chaque profil aux besoins du recruteur",
+          "Développement d'un nouvel agent conversationnel permettant d'affiner la recherche grâce aux retours sur les candidats déjà proposés",
+          "Transformation des retours utilisateurs et demandes de fonctionnalités en améliorations produit, avec optimisation de chaque étape de l'agent",
+        ],
+        results: [
+          "Réduction des coûts LLM d'environ 50% grâce à des modèles open source et au routage entre fournisseurs",
+          "Création d'une plateforme d'évaluation pour mesurer la qualité et prévenir les régressions lors des évolutions de l'agent",
+          "Recherche de candidats rendue 1,5 fois plus rapide grâce à l'optimisation de bout en bout de l'agent",
+          "Mise en production de deux nouvelles versions majeures de l'agent de recrutement",
+          "Augmentation de la satisfaction client de 20%",
+        ],
+      },
+      {
         title: "Co-fondateur & CTO",
         start: "Avril 2025",
         context:
@@ -447,6 +489,27 @@ export const translations = {
       "Data Scientist & Backend Engineer con 6 años de experiencia freelance especializado en Python, Data Engineering, Machine Learning y arquitectura backend. Experto en diseñar APIs escalables, pipelines de datos y despliegue en cloud (AWS). Apasionado por la optimización de rendimiento y la creación de soluciones robustas basadas en datos. He cofundado varias startups y liderado equipos técnicos, enfocándome en productos impulsados por IA e infraestructura de datos a escala.",
     location: "Madrid, España",
     work: [
+      {
+        title: "Lead AI Engineer",
+        start: "Marzo 2026",
+        context:
+          "Plataforma de contratación integral y AI-native que conecta a reclutadores y clientes con el talento más relevante.",
+        responsibilities: [
+          "Responsabilidad integral del diseño, desarrollo y mantenimiento del agente de IA para reclutadores",
+          "Transformación de necesidades de contratación y descripciones de puestos en lenguaje natural en planes del agente, filtros obligatorios y criterios de evaluación puntuados",
+          "Diseño de una búsqueda iterativa en Elasticsearch que genera y refina consultas según la calidad de los candidatos obtenidos",
+          "Generación de listas seleccionadas de candidatos con análisis de IA que explica la adecuación de cada perfil a las necesidades del reclutador",
+          "Desarrollo de un nuevo agente conversacional que permite refinar las búsquedas mediante feedback sobre candidatos previamente propuestos",
+          "Conversión del feedback de usuarios y solicitudes de funcionalidades en mejoras de producto, optimizando cada etapa del agente",
+        ],
+        results: [
+          "Reducción de los costes de LLM en aproximadamente un 50% mediante modelos open source y enrutamiento entre proveedores",
+          "Creación de una plataforma de evaluación para medir la calidad y prevenir regresiones en los cambios del agente",
+          "Búsqueda de candidatos 1,5 veces más rápida mediante la optimización integral del agente",
+          "Lanzamiento de dos nuevas versiones principales del agente de contratación",
+          "Aumento de la satisfacción del cliente en un 20%",
+        ],
+      },
       {
         title: "Co-fundador & CTO",
         start: "Abril 2025",

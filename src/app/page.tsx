@@ -119,10 +119,10 @@ export default function Page() {
                       <div className="font-medium text-foreground">
                         {exp.title}
                       </div>
-                      <div className="grid grid-cols-[1fr_auto] gap-2 items-center sm:flex sm:gap-2">
+                      <div className="flex flex-col gap-0.5 sm:flex-row sm:items-center sm:gap-2">
                         <span>{exp.company}</span>
                         <span className="hidden sm:inline text-muted-foreground/50">•</span>
-                        <span className="text-xs tabular-nums text-right sm:text-left">
+                        <span className="text-xs tabular-nums text-left">
                           {exp.start} - {exp.end}
                         </span>
                       </div>
@@ -149,7 +149,7 @@ export default function Page() {
                   href={education.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-x-3 justify-between group"
+                  className="flex flex-col sm:flex-row sm:items-center gap-x-3 gap-y-1 justify-between group"
                 >
                   <div className="flex items-center gap-x-3 flex-1 min-w-0">
                     {education.logoUrl ? (
@@ -174,7 +174,7 @@ export default function Page() {
                       </div>
                     </div>
                   </div>
-                  <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
+                  <div className="w-full pl-11 sm:w-auto sm:pl-0 flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-left sm:text-right flex-none">
                     <span>
                       {education.start} - {education.end}
                     </span>
